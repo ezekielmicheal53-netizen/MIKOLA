@@ -2,37 +2,39 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Micola - Create Account</title>
+<title>Micola - Welcome</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#fff;padding:20px}
-.logo{font-size:26px;font-weight:900;color:#f59e0b;text-align:center;margin:20px 0}
-h1{text-align:center;font-size:28px}
-p.sub{text-align:center;color:#64748b;margin:8px 0 25px}
-label{font-weight:700;font-size:14px;display:block;margin:15px 0 6px}
-input{width:100%;padding:16px;border:1px solid #e2e8f0;border-radius:12px;font-size:16px;outline:none}
-input:focus{border-color:#f59e0b}
-.btn{display:block;background:linear-gradient(90deg,#f59e0b,#c2410c);color:#fff;text-align:center;padding:17px;border-radius:12px;font-weight:800;font-size:17px;text-decoration:none;margin-top:22px;border:none;width:100%}
-.center{text-align:center;margin-top:18px;color:#64748b}
-.center a{color:#ea580c;font-weight:700;text-decoration:none}
-.back{display:block;text-align:center;margin-top:10px;color:#64748b;text-decoration:none}
+body{background:#fff;color:#0f172a}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px}
+.logo{font-size:24px;font-weight:900;color:#f59e0b}
+.btn{padding:10px 16px;border-radius:999px;font-weight:700;border:1px solid #f59e0b;background:#fff;color:#b45309;text-decoration:none;font-size:14px}
+.btn-orange{background:linear-gradient(90deg,#f59e0b,#c2410c);color:#fff;border:none}
+.wrap{padding:20px 16px;text-align:center}
+.pill{display:inline-block;background:#fff3e0;color:#d97706;padding:8px 18px;border-radius:999px;font-weight:700;font-size:13px}
+h1{font-size:38px;margin:18px 0;line-height:1.1}
+h1 span{color:#f97316}
+.feature{display:flex;gap:14px;text-align:left;padding:16px 0;border-bottom:1px solid #f1f5f9;align-items:center}
+.feature .icon{font-size:32px;min-width:45px;text-align:center}
+.banner{background:#0f172a;color:#f59e0b;text-align:center;padding:12px 6px;font-size:11px;font-weight:700;margin-top:20px}
+.big-btn{display:block;background:linear-gradient(90deg,#f59e0b,#c2410c);color:#fff;text-align:center;padding:18px;border-radius:14px;font-weight:800;font-size:18px;text-decoration:none;margin:18px 16px 10px}
+.ghost{display:block;text-align:center;padding:16px;border:1px solid #f59e0b;color:#c2410c;border-radius:14px;font-weight:800;text-decoration:none;margin:0 16px}
+.small{margin-top:20px;font-size:13px;color:#64748b;text-align:center;padding-bottom:20px}
 </style>
 </head>
 <body>
-<div class="logo">MICOLA.</div>
-<h1>Create Account</h1>
-<p class="sub">Join Micola in 30 seconds</p>
-
-<label>Full Name</label>
-<input placeholder="e.g. Ezekiel Michael">
-<label>Phone Number</label>
-<input placeholder="e.g. 0803 123 4567">
-<label>Password</label>
-<input type="password" placeholder="Create password">
-
-<a class="btn" href="dashboard.html">Create Free Account →</a>
-
-<p class="center">Already have account? <a href="login.html">Login</a></p>
-<a class="back" href="index.html">← Back to Home</a>
+<header><div class="logo">MICOLA.</div><div><a class="btn" href="login.html">Login</a> <a class="btn btn-orange" href="signup.html">Get Started</a></div></header>
+<div class="wrap">
+<div class="pill">🛡️ WELCOME TO MICOLA</div>
+<h1>Welcome to <span>Micola.</span></h1>
+<div class="feature"><div class="icon">⚡</div><p><b>Send money to any bank in seconds.</b></p></div>
+<div class="feature"><div class="icon">📱</div><p><b>Buy data and airtime for less,</b> and pay bills.</p></div>
+<div class="feature"><div class="icon">💱</div><p><b>Buy, sell and swap crypto</b> at high rates.</p></div>
+<div class="feature"><div class="icon">💳</div><p><b>Spend in any currency, anywhere,</b> with your Visa card.</p></div>
+</div>
+<div class="banner">MICOLA - JET TRANSACTION | ZERO RISK | 100% TRANSPARENCY | ZERO CHARGES</div>
+<a class="big-btn" href="signup.html">Get Started Free →</a>
+<a class="ghost" href="#">Explore Features</a>
+<p class="small">⭐ 4.9 Rated • ✅ 100% Secure • ₦0 Charges</p>
 </body>
 </html>
