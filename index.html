@@ -1,23 +1,38 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Micola</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micola - Create Account</title>
 <style>
-body{font-family:Arial;text-align:center;padding:30px;background:#0A0A0A;color:white}
-h1{font-size:32px}
-.card{background:#1A1A1A;padding:15px;margin:10px;border-radius:12px;text-align:left}
-button{background:#00C853;color:white;padding:15px 25px;border:none;border-radius:10px;font-size:18px;width:100%}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff;padding:20px}
+.logo{font-size:26px;font-weight:900;color:#f59e0b;text-align:center;margin:20px 0}
+h1{text-align:center;font-size:28px}
+p.sub{text-align:center;color:#64748b;margin:8px 0 25px}
+label{font-weight:700;font-size:14px;display:block;margin:15px 0 6px}
+input{width:100%;padding:16px;border:1px solid #e2e8f0;border-radius:12px;font-size:16px;outline:none}
+input:focus{border-color:#f59e0b}
+.btn{display:block;background:linear-gradient(90deg,#f59e0b,#c2410c);color:#fff;text-align:center;padding:17px;border-radius:12px;font-weight:800;font-size:17px;text-decoration:none;margin-top:22px;border:none;width:100%}
+.center{text-align:center;margin-top:18px;color:#64748b}
+.center a{color:#ea580c;font-weight:700;text-decoration:none}
+.back{display:block;text-align:center;margin-top:10px;color:#64748b;text-decoration:none}
 </style>
 </head>
 <body>
-<h1>Welcome to Micola.</h1>
-<p>The financial super app that makes life easier, faster & safer.</p>
-<div class="card">Send money to any bank in seconds.</div>
-<div class="card">Buy data and airtime for less, and pay bills.</div>
-<div class="card">Buy, sell and swap crypto at high rates.</div>
-<div class="card">Spend anywhere with your Visa card.</div>
-<br>
-<button>Create Free Account</button>
+<div class="logo">MICOLA.</div>
+<h1>Create Account</h1>
+<p class="sub">Join Micola in 30 seconds</p>
+
+<label>Full Name</label>
+<input placeholder="e.g. Ezekiel Michael">
+<label>Phone Number</label>
+<input placeholder="e.g. 0803 123 4567">
+<label>Password</label>
+<input type="password" placeholder="Create password">
+
+<a class="btn" href="dashboard.html">Create Free Account →</a>
+
+<p class="center">Already have account? <a href="login.html">Login</a></p>
+<a class="back" href="index.html">← Back to Home</a>
 </body>
 </html>
